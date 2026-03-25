@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agora-implement-an-agent-toolchain-health-scor"
+version = "0.1.0"
+description = "Implement an Agent Toolchain Health Scoring & Routing Gate"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "argparse",
+    "json",
+]
+
+[tool.setuptools]
+py-modules = ["main"]
